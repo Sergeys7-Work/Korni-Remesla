@@ -1,0 +1,18 @@
+{
+  "confidence_threshold": 0.75,
+  "confidence": {
+    "clear": 0.95,
+    "unsupported": 0.65,
+    "ambiguous": 0.55,
+    "out_of_scope": 0.95
+  },
+  "weights": {
+    "age": 0.2,
+    "duration": 0.65,
+    "tools": 0.15
+  },
+  "large_group": 20,
+  "supervision_group": 10,
+  "material_round_digits": 1,
+  "score_round_digits": 6
+}
